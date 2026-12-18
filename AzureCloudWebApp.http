@@ -1,0 +1,11 @@
+@AzureCloudWebApp_HostAddress = http://localhost:5236
+
+GET {{AzureCloudWebApp_HostAddress}}/health
+Accept: application/json
+
+###
+
+GET {{AzureCloudWebApp_HostAddress}}/api/info
+Accept: application/json
+
+###
